@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\24790\\.ohos\\config\\default_harmony-ClashVerge_i7fndz_A7BRYXoVRW6SxLwXUE0xJQaaTV6oJoBHxETw=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B8F72478F9E9775E56CFC28D01242BCB1C445BA824622B484EC92F5FEF35BFD0D566D29C777E29C",
+          "profile": "C:\\Users\\24790\\.ohos\\config\\default_harmony-ClashVerge_i7fndz_A7BRYXoVRW6SxLwXUE0xJQaaTV6oJoBHxETw=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\24790\\.ohos\\config\\default_harmony-ClashVerge_i7fndz_A7BRYXoVRW6SxLwXUE0xJQaaTV6oJoBHxETw=.p12",
+          "storePassword": "0000001B46E152A3102BFD3C57C6C43F7A3207C2489B4C6330C5B41B07EE05E3BF4355D5E6E04DCC6FA676"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "targetSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

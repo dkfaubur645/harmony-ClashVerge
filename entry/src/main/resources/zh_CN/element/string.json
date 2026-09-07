@@ -1,0 +1,8 @@
+{
+  "string": [
+    {
+      "name": "vpn_perm_reason",
+      "value": "需要 VPN 权限以创建 TUN 虚拟网卡并将流量转发给代理内核。"
+    }
+  ]
+}

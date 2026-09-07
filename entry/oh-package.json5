@@ -1,0 +1,11 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Clash Verge for HarmonyOS entry module",
+  "main": "",
+  "author": "razor",
+  "license": "GPL-3.0-only",
+  "dependencies": {
+    "@ohos/hypium": "1.0.21"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Clash Verge for HarmonyOS"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Clash Verge"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Clash Verge"
+    },
+    {
+      "name": "vpn_perm_reason",
+      "value": "VPN permission is required to create the TUN interface and route traffic through the proxy core."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "string": [
+    {
+      "name": "vpn_perm_reason",
+      "value": "VPN permission is required to create the TUN interface and route traffic through the proxy core."
+    }
+  ]
+}

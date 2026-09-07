@@ -1,0 +1,19 @@
+{
+  "modelVersion": "6.1.1",
+  "dependencies": {},
+  "execution": {
+    // "analyze": "normal",              // 开启代码分析
+    // "daemon": true,                   // 启用 hvigor 守护进程
+    // "typeCheck": false,               // 开启类型检查
+    // "parallel": true                  // 启用并行编译
+  },
+  "logging": {
+    // "level": "info"                   // 调整日志等级 debug|info|warn|error
+  },
+  "debugging": {
+    // "stacktrace": false               // 关闭堆栈跟踪
+  },
+  "nodeOptions": {
+    // "maxOldSpaceSize": 8192           // 配置 Node 资源空间大小(单位: MB)
+  }
+}
